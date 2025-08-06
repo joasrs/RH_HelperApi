@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Handlers\Commands\Candidato\AtualizarCandidato\" />
+    <Folder Include="Handlers\Commands\Candidato\AdicionarCandidato\" />
+    <Folder Include="Handlers\Commands\Cargo\AdicionarCargo\" />
+    <Folder Include="Handlers\Commands\Status\AdicionarStatus\" />
+    <Folder Include="Handlers\Queries\Candidato\BuscarCandidato\" />
+    <Folder Include="Handlers\Queries\Cargo\BuscarCargo\" />
+    <Folder Include="Handlers\Commands\Cargo\AtualizarCargo\" />
+    <Folder Include="Handlers\Commands\Cargo\RemoverCargo\" />
+    <Folder Include="Handlers\Queries\Status\BuscarUmStatus\" />
+    <Folder Include="Handlers\Commands\Status\AtualizarStatus\" />
+    <Folder Include="Handlers\Commands\Status\RemoverStatus\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="13.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Domain\Domain\Domain.csproj" />
+  </ItemGroup>
+
+</Project>
